@@ -1,0 +1,113 @@
+html{ font-size:20px;}
+body{
+    color: #222222;
+    background-color: #fffdee;
+    /*background-image: linear-gradient(#aaaaaa, #ffffff);*/
+    /*background-image: url("images/pexels-krakograff-textures-124842124-30397833.jpg");*/
+    /*background-size: contain;*/
+    /*background-size: cover;*/
+    background-repeat: no-repeat;
+    font-family: "Verdana Pro", Verdana, sans-serif;
+    margin:0;
+}
+/*Alternate body background colors ==========*/
+body#animation{
+    background-color: #cbfaeb
+}
+#images{
+    background-color: #e1affa;
+}
+body.alternate{
+    background-color:#f8c07d;
+}
+
+h1{
+    font-size:2rem;
+    font-family: "Georgia Pro", Georgia, serif;
+    font-weight: 100;
+}
+p{
+    color:red;
+}
+
+
+/*Responsive image and video styling ======= */
+img, video{
+	max-width: 100%;
+	height: auto;
+}
+
+/*LINK COLORS =================*/
+a, a:visited{
+    color: rgb(255, 255, 255);
+}
+a:hover{
+    color: #aaaaaa;
+}
+/*Site title*/
+.site-title{
+    font-size:1.2rem;
+}
+
+ /*======== Header and nav =============*/
+header{
+    background-color: #c9fed0;
+    padding:10px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+nav{
+    /*background-color: #fffdee;*/
+}
+nav ul{
+    list-style: none; /*remove bullets*/
+    padding: 0; /* removes padding */
+    margin:0; /* removes margin */
+    text-align:right;
+}
+
+nav li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a, nav a:visited{
+    color:#550079;
+    text-decoration: none;
+}
+nav a:hover{
+    color:#e1affa;
+}
+
+/*Major page sections --------*/
+main{
+    max-width: 650px;
+    margin-left:auto;
+    margin-right:auto;
+}
+footer{
+    text-align: center;
+    
+}
+
+.outro{
+    color:#2fd2d2;
+    background-color: rgba(3, 4, 104, 0.7);
+}
+figcaption p{
+    color:darkorchid
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
