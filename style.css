@@ -1,103 +1,76 @@
-html{ font-size:20px;}
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    color: azure;
+    background-color: darkblue;
+}
 body{
-    color: #222222;
-    background-color: #fffdee;
-    /*background-image: linear-gradient(#aaaaaa, #ffffff);*/
-    /*background-image: url("images/pexels-krakograff-textures-124842124-30397833.jpg");*/
-    /*background-size: contain;*/
-    /*background-size: cover;*/
-    background-repeat: no-repeat;
-    font-family: "Verdana Pro", Verdana, sans-serif;
-    margin:0;
-}
-/*Alternate body background colors ==========*/
-body#animation{
-    background-color: #cbfaeb
-}
-#images{
-    background-color: #e1affa;
-}
-body.alternate{
-    background-color:#f8c07d;
+  font-family: Arial, sans-serif;
 }
 
+h1, h2, h3, h4, h5, h6{
+  font-family: "Edu VIC WA NT Hand", cursive;
+}
+html{
+    font-size: 20px;
+}
 h1{
-    font-size:2rem;
-    font-family: "Georgia Pro", Georgia, serif;
-    font-weight: 100;
+    font-size: 2rem;
 }
-p{
-    color:red;
-}
-
-
-/*Responsive image and video styling ======= */
-img, video{
-	max-width: 100%;
-	height: auto;
-}
-
-/*LINK COLORS =================*/
-a, a:visited{
-    color: rgb(255, 255, 255);
-}
-a:hover{
-    color: #aaaaaa;
-}
-/*Site title*/
 .site-title{
     font-size:1.2rem;
+    font-family: "Edu VIC WA NT Hand", cursive;
 }
-
- /*======== Header and nav =============*/
-header{
-    background-color: #c9fed0;
-    padding:10px;
-    display: flex;
-    justify-content: space-between;
-    align-items:center;
-}
-nav{
-    /*background-color: #fffdee;*/
-}
-nav ul{
-    list-style: none; /*remove bullets*/
-    padding: 0; /* removes padding */
-    margin:0; /* removes margin */
-    text-align:right;
-}
-
-nav li{
-    display: inline-block;
-    margin-right: 20px;
-}
-
-nav a, nav a:visited{
-    color:#550079;
-    text-decoration: none;
-}
-nav a:hover{
-    color:#e1affa;
-}
-
-/*Major page sections --------*/
 main{
-    max-width: 650px;
-    margin-left:auto;
-    margin-right:auto;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
 }
-footer{
-    text-align: center;
+a {
+    color: #f14848;
+    /*background-color: rgba(255, 255, 255, 0.68);*/
+}
+a:visited {
+    color: yellow;
+}
+
+main{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
     
 }
 
-.outro{
-    color:#2fd2d2;
-    background-color: rgba(3, 4, 104, 0.7);
+nav ul{
+    list-style: none;
+    padding:0;
+    margin:0;
 }
-figcaption p{
-    color:darkorchid
+nav ul li{
+    display: inline-block;
+    margin-right:20px
+        
 }
+nav a{
+    color:coral;
+}
+nav a:visited{
+    color: coral;
+}
+nav a:hover{
+    background-color:yellow;
+}
+
+
+
+
+
+
+
 
 
 
